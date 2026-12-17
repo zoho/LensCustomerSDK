@@ -10693,7 +10693,63 @@
           {
             "kind": "Function",
             "name": "webView",
-            "printedName": "webView(_:navigationAction:preferences:decisionHandler:)",
+            "printedName": "webView(_:decidePolicyFor:decisionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKNavigationAction",
+                "printedName": "WebKit.WKNavigationAction",
+                "usr": "c:objc(cs)WKNavigationAction"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WebKit.WKNavigationActionPolicy) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKNavigationActionPolicy",
+                    "printedName": "WebKit.WKNavigationActionPolicy",
+                    "usr": "c:@E@WKNavigationActionPolicy"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@LensCustomerSDK@objc(cs)ChatletViewController(im)webView:decidePolicyForNavigationAction:decisionHandler:",
+            "mangledName": "$s15LensCustomerSDK21ChatletViewControllerC03webE0_15decidePolicyFor15decisionHandlerySo05WKWebE0C_So18WKNavigationActionCySo0noI0VctF",
+            "moduleName": "LensCustomerSDK",
+            "objc_name": "webView:decidePolicyForNavigationAction:decisionHandler:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(_:decidePolicyFor:preferences:decisionHandler:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -10751,11 +10807,14 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:15LensCustomerSDK21ChatletViewControllerC03webE0_16navigationAction11preferences15decisionHandlerySo05WKWebE0C_So012WKNavigationI0CSo20WKWebpagePreferencesCySo0nI6PolicyV_AMtctF",
-            "mangledName": "$s15LensCustomerSDK21ChatletViewControllerC03webE0_16navigationAction11preferences15decisionHandlerySo05WKWebE0C_So012WKNavigationI0CSo20WKWebpagePreferencesCySo0nI6PolicyV_AMtctF",
+            "usr": "c:@CM@LensCustomerSDK@objc(cs)ChatletViewController(im)webView:decidePolicyForNavigationAction:preferences:decisionHandler:",
+            "mangledName": "$s15LensCustomerSDK21ChatletViewControllerC03webE0_15decidePolicyFor11preferences15decisionHandlerySo05WKWebE0C_So18WKNavigationActionCSo20WKWebpagePreferencesCySo0opI0V_AMtctF",
             "moduleName": "LensCustomerSDK",
             "intro_iOS": "13.0",
+            "objc_name": "webView:decidePolicyForNavigationAction:preferences:decisionHandler:",
             "declAttributes": [
+              "Dynamic",
+              "ObjC",
               "Preconcurrency",
               "Custom",
               "AccessControl",
@@ -126268,6 +126327,48 @@
       "value": "false"
     },
     {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Chat\/ChatletViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 1515,
+      "length": 22,
+      "value": "\"showChatNotification\""
+    },
+    {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Chat\/ChatletViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26805,
+      "length": 3,
+      "value": "180"
+    },
+    {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Chat\/ChatletViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26854,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Chat\/ChatletViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26860,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Chat\/ChatletViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26867,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Chat\/ChatletViewController.swift",
+      "kind": "Array",
+      "offset": 26923,
+      "length": 44,
+      "value": "[\"zoho\", \"localzoho\", \"zohocloud\", \"zohohq\"]"
+    },
+    {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/LensSessionContent.swift",
       "kind": "StringLiteral",
       "offset": 999,
@@ -134950,42 +135051,42 @@
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/Lens.swift",
       "kind": "Array",
-      "offset": 20250,
+      "offset": 21266,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/Lens.swift",
       "kind": "StringLiteral",
-      "offset": 20407,
+      "offset": 21423,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/Lens.swift",
       "kind": "BooleanLiteral",
-      "offset": 20449,
+      "offset": 21465,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/Lens.swift",
       "kind": "IntegerLiteral",
-      "offset": 20852,
+      "offset": 21868,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/Lens.swift",
       "kind": "StringLiteral",
-      "offset": 21096,
+      "offset": 22112,
       "length": 11,
       "value": "\"ocr-Queue\""
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Lens\/Lens.swift",
       "kind": "IntegerLiteral",
-      "offset": 30843,
+      "offset": 31859,
       "length": 1,
       "value": "1"
     },
@@ -135173,29 +135274,36 @@
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Parser\/ServerPropertiesParser.swift",
+      "kind": "BooleanLiteral",
+      "offset": 312,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Parser\/ServerPropertiesParser.swift",
       "kind": "FloatLiteral",
-      "offset": 321,
+      "offset": 360,
       "length": 5,
       "value": "720.0"
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Parser\/ServerPropertiesParser.swift",
       "kind": "FloatLiteral",
-      "offset": 365,
+      "offset": 404,
       "length": 4,
       "value": "0.03"
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Parser\/ServerPropertiesParser.swift",
       "kind": "FloatLiteral",
-      "offset": 405,
+      "offset": 444,
       "length": 4,
       "value": "30.0"
     },
     {
       "filePath": "\/Users\/jem-8413\/Desktop\/Projects\/Current\/ZohoAssistLens-ExternalSDK_BugBounty\/native\/ZALensFramework\/Common_SDK\/Parser\/ServerPropertiesParser.swift",
       "kind": "FloatLiteral",
-      "offset": 445,
+      "offset": 484,
       "length": 3,
       "value": "0.8"
     },
@@ -135543,49 +135651,49 @@
       "value": "\"stream_direction\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 623,
       "length": 12,
       "value": "\"planeColor\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 865,
       "length": 10,
       "value": "\"AR_Notes\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 997,
       "length": 8,
       "value": "\"border\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1136,
       "length": 13,
       "value": "\"border_line\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1271,
       "length": 8,
       "value": "\"cancel\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1403,
       "length": 9,
       "value": "\"pointer\""
     },
     {
-      "filePath": "\/tmp\/LensCustomerSDK-xc-dd\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jem-8413\/Library\/Developer\/Xcode\/DerivedData\/LensSDK-bxclnddxxjzpyvgdzmushmpmxjqv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LensCustomerSDK\/IntermediateBuildFilesPath\/LensSDK.build\/Release-iphoneos\/LensCustomerSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1536,
       "length": 9,
